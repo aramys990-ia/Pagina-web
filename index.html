@@ -776,6 +776,16 @@
   /* Aviso de cookies compacto: celular más pequeño; computadora en franja baja y larga */
   @media (max-width:700px){#cookie-notice{left:10px;right:10px;bottom:10px;padding:8px 10px;font-size:11.5px;line-height:1.35;gap:6px 8px;border-radius:10px}#cookie-notice p{flex:1 1 100%}#cookie-notice button{font-size:11.5px;padding:4px 10px}}
   @media (min-width:701px){#cookie-notice{max-width:860px;padding:7px 14px;font-size:12.5px;line-height:1.35;gap:10px;border-radius:10px;flex-wrap:nowrap}#cookie-notice p{flex:1 1 auto}#cookie-notice button{font-size:12px;padding:5px 12px;white-space:nowrap}}
+
+  /* ---------- RECURSOS ---------- */
+  #recursos .sec-head{display:block;text-align:center;margin-bottom:28px}
+  #recursos .faq-list{max-width:760px;margin:0 auto}
+  .rec-ul{margin:0 0 18px 18px;padding:0;font-size:14px;color:var(--ink-dim);line-height:1.8}
+  .rec-dl{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none}
+  .rec-dl:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+  .rec-m{margin-left:12px;font-size:12px;color:var(--ink-dim)}
+  @media(max-width:600px){.rec-m{display:block;margin:12px 0 0}}
+  .rec-dl{background:var(--navy);color:#fff}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TCPXWTJFXL"></script>
@@ -845,8 +855,7 @@
         </svg>
       </div>
     </div>
-  <div class="o3-sec" id="acceso-rapido"><div class="ttl">¿Cómo puedo ayudarte?</div><div class="main"><span>¿Es una urgencia?</span><a class="btn-u" href="tel:+525554316073"><i class="rd" aria-hidden="true"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Llama</a></div>
-<div class="sec"><p>¿Quieres una consulta?<a href="https://calendly.com/consultadradonisrmidueno" target="_blank" rel="noopener">Agenda</a></p><p>¿Prefieres escribir?<a href="https://wa.me/525554316073" onclick="event.preventDefault(); abrirWhatsApp('Hola Dr. Ramos, le escribo para:', ['nombre','edad','motivo','antecedentes','tratamiento'], {siempre:true, origen:'seccion_ayuda'});">WhatsApp</a></p></div></div>
+  <div class="o3-sec" id="acceso-rapido"><div class="ttl">¿Cómo puedo ayudarte?</div><div class="main"><span>¿Es una urgencia?</span><a class="btn-u" href="tel:+525554316073"><i class="rd" aria-hidden="true"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Llama</a></div></div>
 </div>
 </header>
 <main>
@@ -1242,6 +1251,7 @@
   </div>
 </section>
 
+<section id="recursos"><div class="wrap"><div class="sec-head"><h2>Prepárate para tu atención</h2></div><div class="faq-list"><details class="faq-item" open><summary><span style="display:flex;align-items:center;gap:12px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none" aria-hidden="true"><path d="M9 11l2 2 4-4M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/></svg>Qué llevar a tu consulta</span></summary><div style="padding:0 24px 22px"><ul class="rec-ul"><li>Antecedentes y alergias</li><li>Lista de medicamentos actuales</li><li>Estudios previos (laboratorio, ECG, imagen)</li><li>Guía para teleconsulta: conexión, luz, lugar tranquilo</li></ul><a class="rec-dl" href="recursos/que-llevar-a-tu-consulta.pdf" download><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 20h16"/></svg> Descargar PDF</a><span class="rec-m">PDF · 1 hoja · Revisado Noviembre 2026</span></div></details><details class="faq-item"><summary><span style="display:flex;align-items:center;gap:12px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6"/></svg>Organiza tu información</span></summary><div style="padding:0 24px 22px"><ul class="rec-ul"><li>Nombre y edad</li><li>Motivo de consulta</li><li>Antecedentes</li><li>Tratamiento actual</li></ul><a class="rec-dl" href="recursos/organiza-tu-informacion.pdf" download><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 20h16"/></svg> Descargar PDF</a><span class="rec-m">PDF · 1 hoja · Revisado Noviembre 2026</span></div></details></div></div></section>
 <section id="preguntas-frecuentes">
   <div class="wrap">
     <div class="sec-head">
