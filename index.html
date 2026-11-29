@@ -1775,12 +1775,13 @@
 <script>
 (function(){var m=document.getElementById('pdf-modal');if(!m)return;
 var ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-var last=null;
+var last=null,file=null;
 function close(){m.classList.remove('show');document.body.style.overflow='';if(last)last.focus();}
 document.querySelectorAll('.rec-dl').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();last=a;
 var h=a.getAttribute('href'),t=a.closest('details').querySelector('summary').textContent.trim();
 var i=document.getElementById('pdf-img');i.src=h.replace(/\.pdf$/,'.png');i.alt=t;
-var o=document.getElementById('pdf-open');o.href=h;o.textContent=ios?o.dataset.open:o.dataset.dl;if(ios)o.removeAttribute('download');else o.setAttribute('download','');m.classList.add('show');document.body.style.overflow='hidden';document.getElementById('pdf-close').focus();});});
+var o=document.getElementById('pdf-open');o.href=h;o.textContent=o.dataset.dl;file=null;if(ios){o.removeAttribute('download');try{fetch(h).then(function(r){return r.blob()}).then(function(b){file=new File([b],h.split('/').pop(),{type:'application/pdf'})}).catch(function(){file=null});}catch(x){}}else o.setAttribute('download','');m.classList.add('show');document.body.style.overflow='hidden';document.getElementById('pdf-close').focus();});});
+document.getElementById('pdf-open').addEventListener('click',function(e){if(ios&&file&&navigator.canShare&&navigator.canShare({files:[file]})){e.preventDefault();navigator.share({files:[file]}).catch(function(){});}});
 document.getElementById('pdf-close').addEventListener('click',close);
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
