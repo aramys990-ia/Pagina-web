@@ -1215,9 +1215,9 @@
         </div>
         <div class="prevalor-consent">
           <input type="checkbox" id="pv-consent">
-          <p>Esta información se enviará directamente por WhatsApp o correo y no se guarda en este sitio. Solo la comparto porque yo lo decido.</p>
+          <p><label for="pv-consent" style="cursor:pointer;">Entiendo que esta información se enviará directamente por WhatsApp o correo y no se guarda en este sitio. Solo la comparto porque yo lo decido.</label> <a href="#privacidad" onclick="var b=document.getElementById('privacy-link');if(b){b.click();}return false;" style="color:inherit;text-decoration:underline;">Consulta el aviso de privacidad.</a></p>
         </div>
-        <p class="prevalor-error" id="pv-error">Escribe tu nombre, el motivo de consulta, y acepta el aviso para continuar.</p>
+        <p class="prevalor-error" id="pv-error" role="alert">Escribe tu nombre, el motivo de consulta y marca la casilla para continuar.</p>
         <div class="prevalor-actions">
           <button type="button" class="prevalor-btn-wa" onclick="prevalorEnviar('whatsapp')">
             <svg viewBox="0 0 32 32" fill="#fff"><path d="M16.001 3C9.096 3 3.5 8.596 3.5 15.5c0 2.42.688 4.68 1.879 6.598L3 29l7.083-2.338A12.44 12.44 0 0 0 16 28c6.904 0 12.5-5.596 12.5-12.5S22.905 3 16.001 3zm0 22.688a10.15 10.15 0 0 1-5.17-1.412l-.371-.22-3.75 1.238 1.255-3.653-.242-.375a10.15 10.15 0 0 1-1.563-5.766c0-5.63 4.582-10.211 10.213-10.211 5.63 0 10.212 4.581 10.212 10.211 0 5.631-4.582 10.212-10.212 10.212z"/></svg>
@@ -1366,7 +1366,7 @@
     <p class="disclaimer">Si presentas una emergencia que ponga en riesgo tu vida, acude de inmediato al servicio de urgencias más cercano o marca al número de emergencias de tu localidad.</p>
     <p>Dr. Adonis Ramos Midueño · Medicina de Urgencias y Medicina de Reanimación · Vital Care Advanced for You</p>
     <p style="margin-top:4px;">Todos los derechos reservados © 2026</p>
-    <p class="last-updated" id="last-updated">Página actualizada: Agosto 2026</p>
+    <p class="last-updated" id="last-updated">Página actualizada: Diciembre 2026</p>
     <p class="footer-social"><a href="https://www.instagram.com/dradonisrmidueno" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/dradonisrmidueno" target="_blank" rel="noopener">Facebook</a></p>
     <p style="margin-top:10px;"><a href="https://share.google/Zzu9MU8hFluUum4Ur" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Perfil en Google</a> &nbsp;·&nbsp; <button type="button" class="footer-link-btn" id="footer-vcard">Guardar contacto</button> &nbsp;·&nbsp; <button type="button" class="footer-link-btn" id="share-site">Compartir sitio</button> &nbsp;·&nbsp; <button type="button" id="privacy-link" class="footer-link-btn">Aviso de privacidad</button></p>
   </div>
